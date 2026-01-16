@@ -1,0 +1,14 @@
+{
+    "ProcessName" : "CTDI_RogersCPEPNLDailySummary",
+    "FileNamePrefix" : "RogersCPEPNLDailySummary",
+    "SourceDataFolderPath" : "C:/00_AutomationHub/01_Data/CTDI_PNL_Daily",
+    "ArchiveFolderPath" : "C:/00_AutomationHub/01_Data/CTDI_PNL_Daily/archive/RogersCPEPNLDailySummary",
+    "StagingSchema" : "staging_RogersCPEPNLDailySummary",
+    "dboSchema" : "dbo_RogersCPEPNLDailySummary",
+    "USP_DataTransferFromStagingToDBO" : "[dbo_RogersCPEPNLDailySummary].[USP_TransferDataFromStagingToDBO]",
+    "database": {
+        "driver": "{SQL Server}",
+        "server": "VWRENBPRSCAAP01", 
+        "database": "CTDI"
+    }  
+}
